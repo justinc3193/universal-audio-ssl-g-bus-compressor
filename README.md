@@ -62,3 +62,4 @@ Set attack to 30 ms and release to auto, then leave them alone for a month. Lear
 Universal Audio and SSL are trademarks of their respective owners. Universal Audio SSL G Bus Compressor is a Universal Audio product; this page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:f5d2d6d344 -->
+
